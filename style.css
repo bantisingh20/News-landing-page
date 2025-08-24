@@ -1,0 +1,190 @@
+html {
+    height: 100%;
+    width: 100%;
+  }
+  
+  #menu-holder {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .bar {
+    height: 5px;
+    width: 35px;
+    background-color: black;
+    margin: 3px;
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  /* for laptop */
+  @media screen and (min-width:1024px) {
+    body {
+      margin: 20px;
+    }
+  
+    ul {
+      display: flex;
+      gap: 4rem;
+    }
+  
+    h2 {
+      text-transform: uppercase;
+    }
+  
+    main {
+      display: flex;
+      margin: 10px;
+      gap: 2rem;
+    }
+  
+    .future {
+      padding: 3px;
+      height: 100px;
+      width: 750px;
+      display: flex;
+      gap: 2rem;
+    }
+  
+    aside {
+      background-color: blueviolet;
+      padding: 40px;
+      border-top-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+  
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      background-color: orange;
+      color: white;
+      border: none;
+      text-transform: capitalize;
+    }
+  
+    aside>article {
+      color: yellowgreen;
+      text-transform: uppercase;
+      font-size: 30px;
+      font-weight: 800;
+    }
+  
+    aside>h4 {
+      font-weight: bold;
+      font-size: 20px;
+    }
+  
+    aside>p {
+      color: antiquewhite;
+      font-weight: 900;
+      word-spacing: 7px;
+    }
+  
+    #logo {
+      margin-top: 9px;
+      margin-left: 15px;
+      font-size: xx-large;
+      font-weight: bolder;
+    }
+  
+    /* hide menu bar */
+    .cut {
+      display: none;
+    }
+  
+    #mobile {
+      display: none;
+    }
+  }
+  
+  /* for mobile and tablet */
+  @media screen and (max-width:460px) {
+  
+    body {
+      margin: 19px;
+    }
+  
+    .laptop {
+      display: none;
+    }
+  
+    .sidenav {
+      padding-top: 15px;
+    }
+  
+    .sidenav a {
+      font-size: 18px;
+    }
+  
+    .sidenav {
+      height: 100%;
+      width: 0%;
+      position: fixed;
+      z-index: 1;
+      background-color: #111;
+      overflow-x: hidden;
+      transition: 0.5s;
+      padding-top: 60px;
+    }
+  
+    .sidenav a {
+      padding: 8px 8px 8px 32px;
+      text-decoration: none;
+      font-size: 25px;
+      color: #818181;
+      display: block;
+      transform: 0.3s;
+    }
+  
+    .sidenav .closebtn {
+      position: absolute;
+      top: 0;
+      right: 25px;
+      font-size: 36px;
+      margin-left: 50px;
+    }
+  
+    img {
+      height: 200px;
+      width: 365px;
+    }
+  
+    #web {
+      display: block;
+      width: fit-content;
+    }
+  
+    button {
+      margin-top: 20px;
+      padding: 5px;
+      background-color: orange;
+      font-size: medium;
+    }
+  
+    aside {
+      height: fit-content;
+      padding: 10px;
+      background-color: rgb(77, 35, 97);
+      border-top-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+  
+    aside>article {
+      color: yellowgreen;
+      text-transform: uppercase;
+      font-size: 25px;
+      font-weight: 700;
+    }
+  
+    aside>h4 {
+      font-weight: bold;
+      font-size: 15px;
+    }
+  
+    aside>p {
+      color: antiquewhite;
+      word-spacing: normal;
+    }
+  }

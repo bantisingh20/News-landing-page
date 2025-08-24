@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <!-- for mobile -->
+  <header id="mobile">
+    <div id="mySidenav" class="sidenav">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="#">Home</a>
+      <a href="#">News</a>
+      <a href="#">About</a>
+      <a href="#">Trending</a>
+      <a href="#">Categories</a>
+    </div>
+    <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+  </header>
+
+
+  <!-- for laptop -->
+  <header class="laptop">
+    <div id="main">
+      <div id="menu-holder">
+        <div for="logo" id="logo">B.</div>
+        <ul>
+          <li>Home</li>
+          <li>News</li>
+          <li>About</li>
+          <li>Trending</li>
+          <li>Categories</li>
+        </ul>
+        <!-- <input type="checkbox"> -->
+
+        <div for="cut" class="cut">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </header>
+
+
+  <!-- image para sect -->
+  <main>
+    <Section>
+      <picture>
+        <img src="image-web-3-mobile.jpg" alt="" id="mobile">
+        <img src="image-web-3-desktop.jpg" alt="" style="height: 350px; width: 750px; " class="laptop">
+
+        <article class="future">
+          <h2 id="bright">The Bright future of Web</h2>
+          <p id="web">we dive into the next evolution of the web that claims it put the
+            power of the platforms back into hands of the people but is it really fulfilling its promises.<br>
+            <button> Read More</button>
+          </p>
+        </article>
+    </Section>
+
+    <!-- aside hydro and news -->
+
+    <aside>
+      <article>News</article>
+      <h4> Electriic cars vs Hydrogen</h4>
+      <p>will hydrogen-fuekled cars ever catch up to EVs?</p>
+      <hr>
+      <h4>The Downsiders of all mistery</h4>
+      <p>what are the possible adverse effects of on-demand AI generation?</p>
+      <hr>
+      <h4> Is vc funding drying up?</h4>
+      <p>private funding by VC firms is down 50% YOY.we take a look at what that means.</p>
+    </aside>
+  </main>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
